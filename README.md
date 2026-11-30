@@ -28,3 +28,9 @@ py -m venv .venv
 3. Open the `.xlsx` file in `timetables/`. The script prints its path.
 
 The script uses Beautiful Soup to read the timetable and pandas to build the workbook. It depends on the page structure used by AGH USOS and may need an update if that changes.
+
+## Example output
+
+The preview shows the workbook generated from the [sample timetable](examples/sample-timetable.html), using group 1 for labs and tutorials. The sample uses fictional class data.
+
+![Example Excel timetable with three days and the selected classes](examples/timetable-preview.png)
