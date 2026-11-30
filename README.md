@@ -1,61 +1,36 @@
 # UsosTimetable
 
-Skrypt w Pythonie do zrobienia własnego planu z planu USOS. Nie znajac swojego planu, jeszcze przed ogarnieciem sie dziekanatu, pozwala oszacowac jak bedzie wygladal plan zajec dla wybranych grup. 
+A Python script that turns an AGH USOS timetable into an Excel file for the groups you choose. I built it to compare possible schedules before my group assignments were confirmed.
 
-Podajesz link do planu, wybierasz domniemane grupy i dostajesz plik `.xlsx` tylko z tymi zajęciami, których grupy wybrales.
+## Set up
 
-Nie ma gwarancji, ze taki plan lekcji, dla danych grup, faktycznie bedzie obowiazywal, program sluzy jedynie wizualizacji. 
+Clone this repository and open its folder. Create a virtual environment and install the dependencies:
 
-Jesli cos nie dziala, to dowolne ai powinno pomoc.  
-## Instalacja
-
-Potrzebny jest Python 3 i Git.
-
-Najpierw pobierz repo:
-
-```bash
-git clone https://github.com/AleksVizvary/UsosTimetable.git
-cd UsosTimetable
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python main.py
 ```
 
-### macOS / Linux
-
-```bash
-python3 -m venv venv
-source venv/bin/activate
-pip install -r requirements.txt
-python3 main.py
-```
-
-### Windows PowerShell
+On Windows PowerShell:
 
 ```powershell
-py -m venv venv
-venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-py main.py
+py -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe main.py
 ```
 
-## Użycie
+## Use it
 
-Po uruchomieniu program poprosi o link do planu USOS:
+1. Paste the URL of a public timetable from AGH USOS.
+2. Select your group for each class type. When prompted, use `y` or `n` to include lectures, PE, and language classes.
+3. Open the `.xlsx` file in `timetables/`. The script prints its path.
 
-```text
-Wklej link do planu USOS:
-```
+The script uses Beautiful Soup to read the timetable and pandas to build the workbook. It depends on the page structure used by AGH USOS and may need an update if that changes.
 
-Otwórz plan grupy w USOS-ie i skopiuj cały adres z przeglądarki.
+## Example output
 
-Potem program pokaże dostępne numery grup dla każdego typu zajęć. Wybierz swoje numery. Przy wykładzie, WF-ie i lektoracie wystarczy odpowiedzieć `y` albo `n`.
+The preview shows the workbook generated from the [sample timetable](examples/sample-timetable.html), using group 1 for labs and tutorials. The sample uses fictional class data.
 
-Gotowy plik zapisze się w folderze `timetables`, np.:
-
-```text
-timetables/schedule_1.xlsx
-```
-
-Przy kolejnym uruchomieniu powstanie `schedule_2.xlsx`, itd.
-
-## Jeśli coś nie działa
-
-Skrypt jest napisany pod obecny format planu na USOS AGH. Jeśli USOS zmieni układ strony, parser może wymagać poprawki.
+![Example Excel timetable with three days and the selected classes](examples/timetable-preview.png)
