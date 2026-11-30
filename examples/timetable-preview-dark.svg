@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1636" height="926" viewBox="0 0 1636 926" role="img" aria-labelledby="title description">
+<title id="title">UsosTimetable — przykładowy eksport XLSX</title>
+<desc id="description">Podgląd ciemnego harmonogramu z autentycznymi nazwami przedmiotów z sylabusa AGH; fikcyjne rozmieszczenie zajęć.</desc>
+<defs><linearGradient id="top" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#251421"/><stop offset="1" stop-color="#1b1019"/></linearGradient><style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#f4dce9;font-weight:400}
+.head{font-weight:700;font-size:34px}
+.body{font-size:32px}
+.title{font-size:56px;font-weight:700}
+.sub{font-size:30px;fill:#c7afbc}
+.course{fill:#fff}
+.grid{stroke:#694b61;stroke-width:1}
+</style></defs>
+<rect width="1636" height="926" fill="#060506"/>
+<text class="title" x="40" y="86">UsosTimetable</text>
+<text class="sub" x="40" y="142">Przykładowy eksport XLSX · grupy 1</text>
+<rect x="40" y="196" width="1558" height="81" fill="url(#top)"/>
+<rect x="40" y="277" width="178" height="614" fill="#110b10"/>
+<rect x="40" y="196" width="1558" height="695" fill="none" class="grid"/>
+<path class="grid" d="M218 196V891 M678 196V891 M1137 196V891 M40 277H1598 M40 397H1598 M40 519H1598 M40 630H1598 M40 765H1598"/>
+<text class="head" x="58" y="247">Godzina</text>
+<text class="head" x="238" y="247">Poniedziałek</text>
+<text class="head" x="698" y="247">Wtorek</text>
+<text class="head" x="1157" y="247">Środa</text>
+<text class="body" x="59" y="326">08:00:00</text>
+<text class="body" x="59" y="450">09:00:00</text>
+<text class="body" x="59" y="561">10:00:00</text>
+<text class="body" x="59" y="684">11:00:00</text>
+<text class="body" x="59" y="816">12:00:00</text>
+<text class="body" x="238" y="326">wykład:</text>
+<text class="body course" x="238" y="365">Finite Element Method</text>
+<text class="body" x="1157" y="326">wykład:</text>
+<text class="body course" x="1157" y="365">Computer Graphics</text>
+<text class="body" x="698" y="450">ćwiczenia:</text>
+<text class="body course" x="698" y="489">Numerical Methods</text>
+<text class="body" x="238" y="560">laboratorium:</text>
+<text class="body course" x="238" y="601">Parallel Programming</text>
+<text class="body" x="698" y="671">laboratorium:</text>
+<text class="body course" x="698" y="709">Fundamentals of</text>
+<text class="body course" x="698" y="748">Artificial Intelligence</text>
+<text class="body" x="1157" y="815">wykład:</text>
+<text class="body course" x="1157" y="853">Heat and Mass Transfer</text>
+</svg>
